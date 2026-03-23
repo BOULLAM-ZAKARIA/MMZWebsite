@@ -1,0 +1,45 @@
+# ========================
+# OS & Editor artifacts
+# ========================
+.DS_Store
+Thumbs.db
+desktop.ini
+*.crdownload
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# JetBrains IDEs
+.idea/
+
+# ========================
+# Logs & temp files
+# ========================
+*.log
+*.tmp
+*.swp
+*.swo
+*~
+
+# ========================
+# Node (if added later)
+# ========================
+node_modules/
+npm-debug.log*
+yarn-error.log*
+package-lock.json
+yarn.lock
+
+# ========================
+# Build outputs (if added)
+# ========================
+dist/
+build/
+
+# ========================
+# Sensitive / local config
+# ========================
+.env
+.env.local
+.env.*.local
